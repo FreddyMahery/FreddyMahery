@@ -12,7 +12,7 @@ J'ai commencé par les télécommunications (CNTEMAD), je suis passé par les ma
 | Projet | En une phrase | La preuve |
 |---|---|---|
 | [Réseau OSPF multi-zones](https://github.com/FreddyMahery/huawei-ensp-ospf-labs) | Réseau national simulé sous Huawei eNSP : 25 routeurs, 6 zones, 5 ABR | Coupure du cœur contournée sans intervention ; 66 déclarations OSPF au lieu de 834 routes statiques |
-| [Churn télécom](https://github.com/FreddyMahery/churn-telecom) | Prévoir le départ des clients d'un opérateur, évalué sans fuite de données | ROC AUC 0,925 sur le test ; 77 départs repérés sur 95 |
+| [Churn télécom](https://github.com/FreddyMahery/churn-telecom) | Repérer à l'avance les clients d'un opérateur qui vont résilier : XGBoost, validation croisée stricte | ROC AUC 0,925 sur le test ; 77 départs repérés sur 95 |
 | [Webmail Postfix / Dovecot](https://github.com/FreddyMahery/web-mail-freddy) | Webmail PHP 8.2 en TLS strict, démo Docker en une commande | 51 contrôles de recette, 114 tests unitaires, intégration continue |
 | [Purificateur d'air à cyanobactéries](https://github.com/FreddyMahery/purificateur-air-cyanobacteries) | Arduino, capteurs et tableau de bord temps réel (Node.js) | 2e prix, Science Hack Day Antananarivo 2023 |
 | [Portfolio](https://github.com/FreddyMahery/portfolio) | Mon portfolio, mené comme un projet (Astro, Netlify) | 137 tests automatiques, 0 violation d'accessibilité |
@@ -21,7 +21,7 @@ J'ai commencé par les télécommunications (CNTEMAD), je suis passé par les ma
 
 - **Réseaux :** adressage IP, routage statique, OSPF multi-zones, Huawei eNSP/VRP, DHCP, Wi-Fi
 - **Systèmes et services :** Linux, Postfix, Dovecot, BIND9, TLS, Docker
-- **Données et IA :** Python, scikit-learn, XGBoost, PyTorch, validation sans fuite, classes déséquilibrées
+- **Données et IA :** Python, scikit-learn, XGBoost, PyTorch, validation croisée stricte, classes déséquilibrées
 - **Développement :** PHP, JavaScript / Node.js, C++ (Arduino)
 - **Outils :** Git, GitHub Actions, Figma, LaTeX
 
