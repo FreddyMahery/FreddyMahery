@@ -28,7 +28,7 @@ J'ai commencé par les télécommunications (CNTEMAD), je suis passé par les ma
 ## Contact
 
 - 🌐 Portfolio : [freddy-mahery-nomena.netlify.app](https://freddy-mahery-nomena.netlify.app)
-- 💼 LinkedIn : [freddy-mahery-nomena](https://www.linkedin.com/in/freddy-mahery-nomena-a6218a2b3/)
+- 💼 LinkedIn : [freddy-mahery-nomena](https://www.linkedin.com/in/freddy-mahery-nomena/)
 - ✉️ E-mail : [freddy.maherynomena@gmail.com](mailto:freddy.maherynomena@gmail.com)
 - 📄 CV (PDF) : [télécharger](https://freddy-mahery-nomena.netlify.app/cv/CV_Freddy_MAHERY_NOMENA.pdf)
 
