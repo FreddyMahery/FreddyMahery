@@ -37,4 +37,4 @@ J'ai commencé par les télécommunications au CNTEMAD (licence, puis master 2 :
 
 ---
 
-<sub>🇬🇧 MSc student in Applied Maths, Computer Science & Statistics (MISA, University of Antananarivo) with a telecom background (CNTEMAD). Networks, monitoring & AI. Looking for a 6-month, full-time final-year internship from January 2027 on AI for network monitoring and operations.</sub>
+<sub>🇬🇧 Master's student in Applied Mathematics, Computer Science and Statistics (MISA, University of Antananarivo) with a telecom background (CNTEMAD). Networks, monitoring and AI. Looking for a 6-month, full-time final-year internship from January 2027 on AI for network monitoring and operations.</sub>
