@@ -13,7 +13,7 @@ J'ai commencé par les télécommunications au CNTEMAD (licence, puis master 2 :
 |---|---|---|
 | [Supervision Zabbix et détection de pannes](https://github.com/FreddyMahery/supervision-ensp-zabbix) | 25 routeurs Huawei supervisés en SNMP et syslog, 12 pannes provoquées, IA comparée à une règle de seuil | 86 % des minutes signalées par l'IA tombent dans une panne (41 % au hasard) ; 21 alarmes ramenées à 12 incidents |
 | [Réseau OSPF multi-zones](https://github.com/FreddyMahery/huawei-ensp-ospf-labs) | Réseau national simulé sous Huawei eNSP : 25 routeurs, 6 zones, 5 ABR | Coupure du cœur contournée sans intervention ; 66 déclarations OSPF au lieu de 834 routes statiques |
-| [Mémoire télécom](https://freddy-mahery-nomena.netlify.app/projets/memoire-bande-passante.html) | Prévoir la bande passante à réserver sur une dorsale MPLS, sur le trafic réel du réseau Abilene | 18 méthodes de prévision, 3 politiques de réservation comparées (résultats après la soutenance) |
+| [Mémoire télécom](https://freddy-mahery-nomena.dev/projets/memoire-bande-passante.html) | Prévoir la bande passante à réserver sur une dorsale MPLS, sur le trafic réel du réseau Abilene | 18 méthodes de prévision, 3 politiques de réservation comparées (résultats après la soutenance) |
 | [Webmail Postfix / Dovecot](https://github.com/FreddyMahery/web-mail-freddy) | Webmail PHP 8.2 en TLS strict, démo Docker en une commande | 51 contrôles de recette, 114 tests unitaires, intégration continue |
 | [Churn télécom](https://github.com/FreddyMahery/churn-telecom) | Repérer à l'avance les clients d'un opérateur qui vont résilier : XGBoost, validation croisée stricte | ROC AUC 0,925 sur le test ; 77 départs repérés sur 95 |
 | [Purificateur d'air à cyanobactéries](https://github.com/FreddyMahery/purificateur-air-cyanobacteries) | Arduino, capteurs et tableau de bord temps réel (Node.js) | 2e prix, Science Hack Day Antananarivo 2023 |
@@ -30,10 +30,10 @@ J'ai commencé par les télécommunications au CNTEMAD (licence, puis master 2 :
 
 ## Contact
 
-- 🌐 Portfolio : [freddy-mahery-nomena.netlify.app](https://freddy-mahery-nomena.netlify.app)
+- 🌐 Portfolio : [freddy-mahery-nomena.dev](https://freddy-mahery-nomena.dev)
 - 💼 LinkedIn : [freddy-mahery-nomena](https://www.linkedin.com/in/freddy-mahery-nomena/)
 - ✉️ E-mail : [freddy.maherynomena@gmail.com](mailto:freddy.maherynomena@gmail.com)
-- 📄 CV (PDF) : [télécharger](https://freddy-mahery-nomena.netlify.app/cv/CV_Freddy_MAHERY_NOMENA.pdf)
+- 📄 CV (PDF) : [télécharger](https://freddy-mahery-nomena.dev/cv/CV_Freddy_MAHERY_NOMENA.pdf)
 
 ---
 
