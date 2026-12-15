@@ -1,28 +1,31 @@
 # Freddy MAHERY NOMENA
 
-**Étudiant en Master 2 MISA · Réseaux, télécoms et IA · Antananarivo, Madagascar**
+**Étudiant en Master 2 MISA · Réseaux, supervision et IA · Antananarivo, Madagascar**
 
-J'ai commencé par les télécommunications (CNTEMAD), je suis passé par les mathématiques, puis par MISA : informatique, statistique appliquée, machine learning. Aujourd'hui, je relie ces deux mondes. Les réseaux produisent des données en continu (journaux, mesures, alarmes) : je veux les mettre au travail pour les équipes qui les exploitent.
+J'ai commencé par les télécommunications au CNTEMAD (licence, puis master 2 : mémoire rédigé, soutenance à venir), avec un stage réseau à la Télévision Malagasy. J'y ai ajouté les mathématiques, puis la formation MISA : informatique, statistique appliquée, machine learning. Les réseaux produisent des données en continu (journaux, mesures, alarmes) : je veux les mettre au travail pour les équipes qui les exploitent.
 
-> 🎯 **Je cherche un stage de fin d'études** de 6 mois minimum, dès janvier 2027, à Antananarivo.
+> 🎯 **Je cherche un stage de fin d'études** de 6 mois minimum, à temps plein, dès janvier 2027, à Antananarivo.
 > Thème envisagé : **l'IA appliquée à la supervision et à l'exploitation des réseaux** (corrélation d'alarmes, détection d'anomalies, prévision de charge), construit avec l'entreprise à partir de ses problèmes réels.
 
 ## Projets en vitrine
 
 | Projet | En une phrase | La preuve |
 |---|---|---|
+| [Supervision Zabbix et détection de pannes](https://github.com/FreddyMahery/supervision-ensp-zabbix) | 25 routeurs Huawei supervisés en SNMP et syslog, 12 pannes provoquées, IA comparée à une règle de seuil | 86 % des minutes signalées par l'IA tombent dans une panne (41 % au hasard) ; 21 alarmes ramenées à 12 incidents |
 | [Réseau OSPF multi-zones](https://github.com/FreddyMahery/huawei-ensp-ospf-labs) | Réseau national simulé sous Huawei eNSP : 25 routeurs, 6 zones, 5 ABR | Coupure du cœur contournée sans intervention ; 66 déclarations OSPF au lieu de 834 routes statiques |
-| [Churn télécom](https://github.com/FreddyMahery/churn-telecom) | Repérer à l'avance les clients d'un opérateur qui vont résilier : XGBoost, validation croisée stricte | ROC AUC 0,925 sur le test ; 77 départs repérés sur 95 |
+| [Mémoire télécom](https://freddy-mahery-nomena.netlify.app/projets/memoire-bande-passante.html) | Prévoir la bande passante à réserver sur une dorsale MPLS, sur le trafic réel du réseau Abilene | 18 méthodes de prévision, 3 politiques de réservation comparées (résultats après la soutenance) |
 | [Webmail Postfix / Dovecot](https://github.com/FreddyMahery/web-mail-freddy) | Webmail PHP 8.2 en TLS strict, démo Docker en une commande | 51 contrôles de recette, 114 tests unitaires, intégration continue |
+| [Churn télécom](https://github.com/FreddyMahery/churn-telecom) | Repérer à l'avance les clients d'un opérateur qui vont résilier : XGBoost, validation croisée stricte | ROC AUC 0,925 sur le test ; 77 départs repérés sur 95 |
 | [Purificateur d'air à cyanobactéries](https://github.com/FreddyMahery/purificateur-air-cyanobacteries) | Arduino, capteurs et tableau de bord temps réel (Node.js) | 2e prix, Science Hack Day Antananarivo 2023 |
-| [Portfolio](https://github.com/FreddyMahery/portfolio) | Mon portfolio, mené comme un projet (Astro, Netlify) | 137 tests automatiques, 0 violation d'accessibilité |
+| [Portfolio](https://github.com/FreddyMahery/portfolio) | Mon portfolio, mené comme un projet (Astro, Netlify) | 153 tests automatiques, 0 violation d'accessibilité sur 15 pages |
 
 ## Compétences
 
-- **Réseaux :** adressage IP, routage statique, OSPF multi-zones, Huawei eNSP/VRP, DHCP, Wi-Fi
-- **Systèmes et services :** Linux, Postfix, Dovecot, BIND9, TLS, Docker
-- **Données et IA :** Python, scikit-learn, XGBoost, PyTorch, validation croisée stricte, classes déséquilibrées
-- **Développement :** PHP, JavaScript / Node.js, C++ (Arduino)
+- **Réseaux :** adressage IP, routage statique, OSPF multi-zones, Huawei eNSP ; supervision Zabbix, SNMP, syslog ; VoIP (Asterisk, SIP) ; Wi-Fi, DHCP
+- **Systèmes et services :** Linux (Debian), Apache, Postfix, Dovecot, BIND9, TLS, Samba AD, Docker
+- **Données et IA :** Python, scikit-learn, XGBoost, PyTorch ; détection d'anomalies, séries temporelles, validation croisée stricte
+- **Développement :** PHP (back-end), Python (IA, données), JavaScript / Node.js, C++ (Arduino)
+- **Bases de données :** MariaDB, SQLite ; MongoDB, Redis, Cassandra
 - **Outils :** Git, GitHub Actions, Figma, LaTeX
 
 ## Contact
@@ -34,4 +37,4 @@ J'ai commencé par les télécommunications (CNTEMAD), je suis passé par les ma
 
 ---
 
-<sub>🇬🇧 MSc student in Applied Maths, Computer Science & Statistics (MISA, University of Antananarivo). Networks, telecom & AI. Looking for a 6-month final-year internship from January 2027 on AI for network monitoring and operations.</sub>
+<sub>🇬🇧 MSc student in Applied Maths, Computer Science & Statistics (MISA, University of Antananarivo) with a telecom background (CNTEMAD). Networks, monitoring & AI. Looking for a 6-month, full-time final-year internship from January 2027 on AI for network monitoring and operations.</sub>
