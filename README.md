@@ -1,6 +1,6 @@
 # Freddy MAHERY NOMENA
 
-**Étudiant en Master 2 MISA · Réseaux, supervision et IA · Antananarivo, Madagascar**
+**Étudiant en Master 2 MISA · Double compétence télécoms et informatique · Antananarivo, Madagascar**
 
 J'ai commencé par les télécommunications au CNTEMAD (licence, puis master 2 : mémoire rédigé, soutenance à venir), avec un stage réseau à la Télévision Malagasy. J'y ai ajouté les mathématiques, puis la formation MISA : informatique, statistique appliquée, machine learning. Les réseaux produisent des données en continu (journaux, mesures, alarmes) : je veux les mettre au travail pour les équipes qui les exploitent.
 
