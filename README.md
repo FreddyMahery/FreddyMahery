@@ -2,7 +2,7 @@
 
 **Étudiant en Master 2 MISA · Double compétence télécoms et informatique · Antananarivo, Madagascar**
 
-J'ai commencé par les télécommunications au CNTEMAD (licence, puis master 2 : mémoire rédigé, soutenance à venir), avec un stage réseau à la Télévision Malagasy. J'y ai ajouté les mathématiques, puis la formation MISA : informatique, statistique appliquée, apprentissage automatique. Les réseaux produisent des données en continu (journaux, mesures, alarmes) : je veux les mettre au travail pour les équipes qui les exploitent.
+Mon parcours a commencé dans les télécommunications, au CNTEMAD, avec une licence, un master 2 (soutenance à venir) et un stage d'administration réseau à la Télévision Malagasy. J'ai ensuite étudié les mathématiques à l'Université d'Antananarivo, puis rejoint la formation MISA, où j'ai appris à programmer, à analyser des données et à construire des modèles d'intelligence artificielle. Les réseaux deviennent plus difficiles à surveiller, et l'intelligence artificielle aide à détecter les pannes plus tôt et à anticiper la charge. C'est dans ce domaine que je veux mettre mes compétences au service d'une équipe télécom.
 
 > 🎯 **Je cherche un stage de fin d'études** de 6 mois minimum, à temps plein, dès janvier 2027, à Antananarivo.
 > Thème envisagé : **l'IA appliquée à la supervision et à l'exploitation des réseaux** (corrélation d'alarmes, détection d'anomalies, prévision de charge), construit avec l'entreprise à partir de ses problèmes réels.
